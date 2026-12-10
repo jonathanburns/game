@@ -506,19 +506,19 @@ const FLANNEL = {
     'j.hk': { name: 'FLYING KICK', s: 6, a: 9, dmg: 95, hs: 20, bs: 15, hb: ['TOE_F', 44, 34], fr: [null, 'jKick'], pose: 'jKick', level: 'high', air: 1, heavy: 1, w: 'wH' },
     throw: { name: 'TIMBER TOSS', s: 3, a: 2, r: 22, dmg: 130, range: 100, throw: 1, fr: ['grab', 'heave'] },
     // Specials
-    flare: { name: 'LENS FLARE', cmd: 'qcf', btn: 'p', type: 'projectile', s: 12, r: 30, pose: 'flare', wind: 'flareWind', fr: ['flareWind', 'flare'], say: 'lens flare',
+    flare: { name: 'LENS FLARE', cmd: 'downFwd', btn: 'p', type: 'projectile', s: 12, r: 30, pose: 'flare', wind: 'flareWind', fr: ['flareWind', 'flare'], say: 'lens flare',
       proj: { speed: [4.3, 6.8], dmg: 80, chip: 12, hs: 22, bs: 18, at: 'FIST_F', w: 26, h: 22, kind: 'flare' } },
-    uppercut: { name: 'TIMBER UPPERCUT', cmd: 'dp', btn: 'p', type: 'rising', s: 3, a: 12, land: 12, vy: [8.6, 10.6], vx: [1.6, 2.4], dmg: [100, 130],
+    uppercut: { name: 'TIMBER UPPERCUT', cmd: 'downUp', btn: 'p', type: 'rising', s: 3, a: 12, land: 12, vy: [8.6, 10.6], vx: [1.6, 2.4], dmg: [100, 130],
       inv: [5, 8], hs: 24, bs: 18, hb: ['FIST_B', 40, 56], kd: 1, heavy: 1, fr: ['upWind', 'upRise', 'upFall'], reach: 't', tall: 40, say: 'timber!', sayStrong: 1, sayPitch: 1.2 },
-    twister: { name: 'PLAID TWISTER', cmd: 'qcb', btn: 'k', type: 'spin', s: 8, travel: [24, 32], vx: [4.2, 5.6], every: 9, dmg: 40, r: 14,
+    twister: { name: 'PLAID TWISTER', cmd: 'downBack', btn: 'k', type: 'spin', s: 8, travel: [24, 32], vx: [4.2, 5.6], every: 9, dmg: 40, r: 14,
       hs: 16, bs: 12, chip: 6, hb: ['TOE_F', 46, 34], kd: 1, fr: [null, 'twister'] },
-    nova: { name: 'SUPERNOVA FLARE', cmd: 'qcf2', btn: 'p', type: 'beam', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 50, chip: 10, hs: 20, bs: 16, fr: ['novaCharge', 'nova', 'flare'] },
+    nova: { name: 'SUPERNOVA FLARE', cmd: 'downDown', btn: 'p', type: 'beam', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 50, chip: 10, hs: 20, bs: 16, fr: ['novaCharge', 'nova', 'flare'] },
   },
   moveList: [
-    ['LENS FLARE', '↓↘→ + P', 'FIREBALL. LP SLOW, HP FAST'],
-    ['TIMBER UPPERCUT', '→↓↘ + P', 'ANTI-AIR, INVINCIBLE START'],
-    ['PLAID TWISTER', '↓↙← + K', 'SPINNING KICK, 3 HITS'],
-    ['SUPERNOVA FLARE', '↓↘→↓↘→ + P', 'SUPER BEAM. NEEDS FULL METER'],
+    ['LENS FLARE', '↓ → + P', 'FIREBALL. LP SLOW, HP FAST'],
+    ['TIMBER UPPERCUT', '↓ ↑ + P', 'ANTI-AIR, INVINCIBLE START'],
+    ['PLAID TWISTER', '↓ ← + K', 'SPINNING KICK, 3 HITS'],
+    ['SUPERNOVA FLARE', '↓ ↓ + P', 'SUPER BEAM. NEEDS FULL METER'],
     ['TIMBER TOSS', '→ OR ← + HP', 'THROW (CLOSE)'],
   ],
   quotes: [
@@ -564,20 +564,20 @@ const SILVER_FOX = {
     'j.hk': { name: 'FLYING KICK', s: 6, a: 9, dmg: 95, hs: 20, bs: 15, hb: ['TOE_F', 44, 34], bx: -7, fr: [null, 'jKick'], level: 'high', air: 1, heavy: 1, w: 'wH' },
     throw: { name: 'CHUMP CHANGE', s: 3, a: 2, r: 22, dmg: 130, range: 100, throw: 1, fr: ['grab', 'heave'] },
     // Specials
-    dollar: { name: 'SILVER DOLLAR', cmd: 'qcf', btn: 'p', type: 'projectile', s: 12, r: 31, fr: ['coinWind', 'coinFlick'], say: 'silver dollar',
+    dollar: { name: 'SILVER DOLLAR', cmd: 'downFwd', btn: 'p', type: 'projectile', s: 12, r: 31, fr: ['coinWind', 'coinFlick'], say: 'silver dollar',
       proj: { speed: [4.6, 7.0], dmg: 70, chip: 10, hs: 21, bs: 17, w: 22, h: 22, kind: 'coin', cruise: 150 } },
-    crescent: { name: 'SILVER CRESCENT', cmd: 'dp', btn: 'k', type: 'rising', flip: 1, s: 3, a: 12, land: 13, vy: [9.4, 10.8], vx: [0.9, 1.5], dmg: [95, 125],
+    crescent: { name: 'SILVER CRESCENT', cmd: 'downUp', btn: 'k', type: 'rising', flip: 1, s: 3, a: 12, land: 13, vy: [9.4, 10.8], vx: [0.9, 1.5], dmg: [95, 125],
       inv: [5, 8], hs: 24, bs: 18, hb: ['TOE_F', 40, 72], bx: -20, kd: 1, heavy: 1, fr: ['crescentWind', 'crescentKick', 'jumpTuck'], reach: 't', tall: 40, say: 'crescent!', sayStrong: 1, sayPitch: 1.2 },
-    quick: { name: 'QUICKSILVER', cmd: 'qcb', btn: 'p', type: 'rush', s: 6, travel: [18, 26], vx: [4.8, 5.9], every: 6, hits: [3, 4], dmg: 27, r: 19,
+    quick: { name: 'QUICKSILVER', cmd: 'downBack', btn: 'p', type: 'rush', s: 6, travel: [18, 26], vx: [4.8, 5.9], every: 6, hits: [3, 4], dmg: 27, r: 19,
       hs: 15, bs: 11, chip: 5, hb: ['FIST_F', 40, 30], kd: 1, fr: ['crossWind', 'rushA', 'rushB'], say: 'quicksilver!', sayStrong: 1 },
-    storm: { name: 'STERLING STORM', cmd: 'qcf2', btn: 'p', type: 'beam', kind: 'coins', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 48, chip: 10, hs: 20, bs: 16,
+    storm: { name: 'STERLING STORM', cmd: 'downDown', btn: 'p', type: 'beam', kind: 'coins', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 48, chip: 10, hs: 20, bs: 16,
       fr: ['stormCharge', 'stormCharge', 'stormRelease'] },
   },
   moveList: [
-    ['SILVER DOLLAR', '↓↘→ + P', 'COIN FLICK. LP SLOW, HP FAST'],
-    ['SILVER CRESCENT', '→↓↘ + K', 'FLIP KICK ANTI-AIR, INVINCIBLE START'],
-    ['QUICKSILVER', '↓↙← + P', 'DASHING PUNCH RUSH, UP TO 4 HITS'],
-    ['STERLING STORM', '↓↘→↓↘→ + P', 'SUPER COIN STORM. NEEDS FULL METER'],
+    ['SILVER DOLLAR', '↓ → + P', 'COIN FLICK. LP SLOW, HP FAST'],
+    ['SILVER CRESCENT', '↓ ↑ + K', 'FLIP KICK ANTI-AIR, INVINCIBLE START'],
+    ['QUICKSILVER', '↓ ← + P', 'DASHING PUNCH RUSH, UP TO 4 HITS'],
+    ['STERLING STORM', '↓ ↓ + P', 'SUPER COIN STORM. NEEDS FULL METER'],
     ['CHUMP CHANGE', '→ OR ← + HP', 'THROW (CLOSE)'],
   ],
   quotes: [
@@ -624,20 +624,20 @@ const FLIP = {
     'j.hk': { name: 'FLYING KICK', s: 6, a: 9, dmg: 95, hs: 20, bs: 15, hb: ['TOE_F', 44, 34], bx: 4, fr: [null, 'jKick'], level: 'high', air: 1, heavy: 1, w: 'wH' },
     throw: { name: 'DISMOUNT', s: 3, a: 2, r: 22, dmg: 130, range: 100, throw: 1, fr: ['grab', 'heave'] },
     // Specials
-    chalk: { name: 'CHALK CLOUD', cmd: 'qcf', btn: 'p', type: 'projectile', s: 13, r: 32, fr: ['chalkClap', 'chalkThrow'], say: 'chalk cloud',
+    chalk: { name: 'CHALK CLOUD', cmd: 'downFwd', btn: 'p', type: 'projectile', s: 13, r: 32, fr: ['chalkClap', 'chalkThrow'], say: 'chalk cloud',
       proj: { speed: [3.6, 5.6], dmg: 78, chip: 10, hs: 22, bs: 18, w: 34, h: 26, kind: 'chalk', cruise: 150 } },
-    leap: { name: 'SPLIT LEAP', cmd: 'dp', btn: 'k', type: 'rising', s: 3, a: 12, land: 12, vy: [9.2, 10.8], vx: [1.0, 1.6], dmg: [95, 125],
+    leap: { name: 'SPLIT LEAP', cmd: 'downUp', btn: 'k', type: 'rising', s: 3, a: 12, land: 12, vy: [9.2, 10.8], vx: [1.0, 1.6], dmg: [95, 125],
       inv: [5, 8], hs: 24, bs: 18, box: [-9, 33, 40, 210], kd: 1, heavy: 1, fr: ['leapSpring', 'splitLeap', 'jumpFall'], say: 'hup!', sayStrong: 1, sayPitch: 1.5 },
-    wheel: { name: 'CARTWHEEL', cmd: 'qcb', btn: 'k', type: 'rush', turns: [1, 2], s: 7, travel: [20, 30], vx: [4.6, 5.4], every: 8, hits: [2, 3], dmg: 38, r: 14,
+    wheel: { name: 'CARTWHEEL', cmd: 'downBack', btn: 'k', type: 'rush', turns: [1, 2], s: 7, travel: [20, 30], vx: [4.6, 5.4], every: 8, hits: [2, 3], dmg: 38, r: 14,
       hs: 16, bs: 12, chip: 6, box: [4, 64, 10, 170], kd: 1, fr: ['wheelReach', 'wheelStar'], end: 'crouch' },
-    ten: { name: 'PERFECT 10', cmd: 'qcf2', btn: 'k', type: 'rush', super: 1, flash: 42, turns: [5, 5], tumble: 1, s: 4, travel: [60, 60], vx: [7.5, 7.5], every: 7, hits: [6, 6],
+    ten: { name: 'PERFECT 10', cmd: 'downDown', btn: 'k', type: 'rush', super: 1, flash: 42, turns: [5, 5], tumble: 1, s: 4, travel: [60, 60], vx: [7.5, 7.5], every: 7, hits: [6, 6],
       dmg: 50, chip: 10, r: 40, invT: 16, hs: 20, bs: 14, box: [4, 70, 10, 176], kd: 1, fr: ['tenSalute', 'wheelStar', 'jumpTuck'], end: 'tenLanding', score: 1 },
   },
   moveList: [
-    ['CHALK CLOUD', '↓↘→ + P', 'CHALK PROJECTILE. LP SLOW, HP FAST'],
-    ['SPLIT LEAP', '→↓↘ + K', 'LEAPING ANTI-AIR, INVINCIBLE START'],
-    ['CARTWHEEL', '↓↙← + K', 'ROLLING ATTACK, 2-3 HITS'],
-    ['PERFECT 10', '↓↘→↓↘→ + K', 'SUPER TUMBLING PASS. NEEDS FULL METER'],
+    ['CHALK CLOUD', '↓ → + P', 'CHALK PROJECTILE. LP SLOW, HP FAST'],
+    ['SPLIT LEAP', '↓ ↑ + K', 'LEAPING ANTI-AIR, INVINCIBLE START'],
+    ['CARTWHEEL', '↓ ← + K', 'ROLLING ATTACK, 2-3 HITS'],
+    ['PERFECT 10', '↓ ↓ + K', 'SUPER TUMBLING PASS. NEEDS FULL METER'],
     ['DISMOUNT', '→ OR ← + HP', 'THROW (CLOSE)'],
   ],
   quotes: [
@@ -683,20 +683,20 @@ const BRICK = {
     'j.hk': { name: 'FLYING KICK', s: 6, a: 9, dmg: 95, hs: 20, bs: 15, hb: ['TOE_F', 44, 34], bx: 4, fr: [null, 'jKick'], level: 'high', air: 1, heavy: 1, w: 'wH' },
     throw: { name: 'RODEO TOSS', s: 3, a: 2, r: 22, dmg: 130, range: 100, throw: 1, fr: ['grab', 'heave'] },
     // Specials
-    toss: { name: 'BRICK TOSS', cmd: 'qcf', btn: 'p', type: 'projectile', s: 12, r: 30, fr: ['tossWind', 'tossThrow'], say: 'heads up!',
+    toss: { name: 'BRICK TOSS', cmd: 'downFwd', btn: 'p', type: 'projectile', s: 12, r: 30, fr: ['tossWind', 'tossThrow'], say: 'heads up!',
       proj: { speed: [4.6, 7.0], dmg: 74, chip: 10, hs: 21, bs: 17, w: 22, h: 20, kind: 'brick', origin: [42, 148] } },
-    tower: { name: 'TOWER UP', cmd: 'dp', btn: 'p', type: 'rising', tower: 1, s: 3, a: 12, land: 12, vy: [9.2, 10.8], vx: [0.5, 0.9], dmg: [95, 125],
+    tower: { name: 'TOWER UP', cmd: 'downUp', btn: 'p', type: 'rising', tower: 1, s: 3, a: 12, land: 12, vy: [9.2, 10.8], vx: [0.5, 0.9], dmg: [95, 125],
       inv: [5, 8], hs: 24, bs: 18, box: [-8, 34, 40, 212], kd: 1, heavy: 1, fr: ['towerSlam', 'towerRise', 'jumpFall'], say: 'tower up!', sayStrong: 1, sayPitch: 1.4 },
-    scatter: { name: 'OUCH BRICKS', cmd: 'qcb', btn: 'k', type: 'projectile', s: 10, r: 26, fr: ['scatterGrab', 'scatterThrow'],
+    scatter: { name: 'OUCH BRICKS', cmd: 'downBack', btn: 'k', type: 'projectile', s: 10, r: 26, fr: ['scatterGrab', 'scatterThrow'],
       proj: { kind: 'trap', speed: [2.6, 4.2], vy0: 3.2, life: 200, dmg: 48, chip: 0, hs: 26, bs: 12, w: 74, h: 18, level: 'low', origin: [44, 60] } },
-    buster: { name: 'BRICK BUSTER', cmd: 'qcf2', btn: 'p', type: 'beam', kind: 'brickfist', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 48, chip: 10, hs: 20, bs: 16,
+    buster: { name: 'BRICK BUSTER', cmd: 'downDown', btn: 'p', type: 'beam', kind: 'brickfist', super: 1, flash: 42, s: 8, a: 44, r: 26, every: 7, dmg: 48, chip: 10, hs: 20, bs: 16,
       fr: ['busterBuild', 'busterBuild', 'busterLaunch'], beamReach: 'u' },
   },
   moveList: [
-    ['BRICK TOSS', '↓↘→ + P', 'THROWN BRICK. LP SLOW, HP FAST'],
-    ['TOWER UP', '→↓↘ + P', 'BRICK-TOWER UPPERCUT, INVINCIBLE START'],
-    ['OUCH BRICKS', '↓↙← + K', 'FLOOR TRAP. JUMP OVER IT OR BLOCK LOW'],
-    ['BRICK BUSTER', '↓↘→↓↘→ + P', 'SUPER BRICK FIST. NEEDS FULL METER'],
+    ['BRICK TOSS', '↓ → + P', 'THROWN BRICK. LP SLOW, HP FAST'],
+    ['TOWER UP', '↓ ↑ + P', 'BRICK-TOWER UPPERCUT, INVINCIBLE START'],
+    ['OUCH BRICKS', '↓ ← + K', 'FLOOR TRAP. JUMP OVER IT OR BLOCK LOW'],
+    ['BRICK BUSTER', '↓ ↓ + P', 'SUPER BRICK FIST. NEEDS FULL METER'],
     ['RODEO TOSS', '→ OR ← + HP', 'THROW (CLOSE)'],
   ],
   quotes: [
@@ -758,7 +758,7 @@ async function prepareCharacter(C) {
     }
   }
   C.specials = Object.keys(C.moves).filter(k => C.moves[k].cmd).sort((a, b) => {
-    const r = m => (m.super ? 0 : m.cmd === 'dp' ? 1 : 2); return r(C.moves[a]) - r(C.moves[b]);
+    const r = m => (m.super ? 0 : m.cmd === 'downUp' ? 1 : 2); return r(C.moves[a]) - r(C.moves[b]);
   });
   if (C.frames) {
     const [fa, fm] = await Promise.all([loadImg(C.frames.atlas), loadImg(C.frames.mat)]);
@@ -782,11 +782,13 @@ async function prepareCharacter(C) {
 const FR = (f, o) => Object.assign({ f, sx: 1, r: 0, dy: 0 }, o);
 
 // ===================== FIGHTER =====================
+// Every special is DOWN, then one more direction, then the move's button (numpad notation, 6 = toward the opponent).
+// The first DOWN must be a plain down, so blocking low (1) and then stepping off doesn't throw out a special.
 const CMD = {
-  qcf: { seq: [[2, 1], [3], [6]], win: 18, last: 6 },
-  qcb: { seq: [[2, 3], [1], [4]], win: 18, last: 6 },
-  dp: { seq: [[6, 3], [2, 1], [3]], win: 20, last: 3 },
-  qcf2: { seq: [[2], [3], [6], [2], [3], [6]], win: 40, last: 6 },
+  downFwd: { seq: [[2], [6]], win: 24, last: 8 },                          // ↓ →  projectile
+  downUp: { seq: [[2], [7, 8, 9]], win: 24, last: 8 },                     // ↓ ↑  rising move
+  downBack: { seq: [[2], [4]], win: 24, last: 8 },                         // ↓ ←  third special
+  downDown: { seq: [[1, 2, 3], [4, 5, 6, 7, 8, 9], [1, 2, 3]], win: 28, last: 8 },   // ↓ ↓  super (let go of down in between)
 };
 function dirNum(bits, facing) {
   const f = facing > 0 ? bits & 8 : bits & 4, b = facing > 0 ? bits & 4 : bits & 8;
@@ -848,7 +850,6 @@ class Fighter {
       const b = m.btn === 'p' ? P : K; if (!b) continue;
       if (m.super && this.meter < 100) continue;
       if (!this.cmd(m.cmd)) continue;
-      if (m.cmd === 'dp' && this.dir() === 6 && this.cmd('qcf')) continue;
       if (m.type === 'projectile' && this.g.projs.some(p => p.owner === this)) continue;
       this.buf[b] = 0; this.start(k, b[0] === 'h' ? 1 : 0); return true;
     }
@@ -934,6 +935,7 @@ class Fighter {
         break;
       }
       case 'jsq':
+        if (G.canFight() && this.trySpecial()) break;          // ↓ ↑ + button pressed just after UP still counts
         if (this.t >= 4) {
           this.set('air'); this.vy = st.jumpV; this.vx = this.jumpDir * st.jumpH * this.facing; this.airMoveUsed = false; AU.sfx('jump');
         }
@@ -1517,9 +1519,10 @@ class CPU {
     // use the button type this fighter's move actually needs (e.g. a kick uppercut)
     const mv = Object.values(me.C.moves).find(m => m.cmd === name);
     if (mv) btn = btn[0] + (mv.btn === 'k' ? 'k' : 'p');
+    // paced like the old motions (the move comes out on the same frame as before), so the CPU isn't any faster
     const M = {
-      qcf: [['d', 2], ['d+f', 2], ['f+' + btn, 2]], dp: [['f', 2], ['d', 2], ['d+f+' + btn, 2]],
-      qcb: [['d', 2], ['d+b', 2], ['b+' + btn, 2]], qcf2: [['d', 2], ['d+f', 2], ['f', 2], ['d', 2], ['d+f', 2], ['f+' + btn, 2]],
+      downFwd: [['d', 4], ['f+' + btn, 2]], downUp: [['d', 4], ['u+' + btn, 2]],
+      downBack: [['d', 4], ['b+' + btn, 2]], downDown: [['d', 4], ['', 4], ['d', 2], ['d+' + btn, 2]],
     };
     this.seq(me, M[name]);
   }
@@ -1549,8 +1552,8 @@ class CPU {
         const k = me.move.key;
         if (k === 'st.lp' || k === 'cr.lp' || k === 'cr.lk') {
           if (chance(0.5) && k !== 'cr.lk') this.seq(me, [['', 3], [k[0] === 'c' ? 'd+lk' : 'lp', 2]]);
-          else this.special(me, me.meter >= 100 && chance(P.superP) ? 'qcf2' : 'qcf', 'lp');
-        } else if (k === 'st.hp' || k === 'cr.hp' || k === 'st.lk') this.special(me, chance(0.5) ? 'dp' : 'qcf', 'hp');
+          else this.special(me, me.meter >= 100 && chance(P.superP) ? 'downDown' : 'downFwd', 'lp');
+        } else if (k === 'st.hp' || k === 'cr.hp' || k === 'st.lk') this.special(me, chance(0.5) ? 'downUp' : 'downFwd', 'hp');
         if (this.q.length) return this.q.shift();
       }
     }
@@ -1558,7 +1561,7 @@ class CPU {
       if (!me.airMoveUsed && dist < 95 && op.y < me.y + 10 && me.vy < 2) return this.st(me, chance(0.6) ? 'hk' : 'hp');
       return {};
     }
-    if (me.state === 'rise' && me.t > 16 && chance(P.aa * 0.25)) { this.special(me, 'dp', 'hp'); return {}; }
+    if (me.state === 'rise' && me.t > 16 && chance(P.aa * 0.25)) { this.special(me, 'downUp', 'hp'); return {}; }
     if (!ACTIONABLE.has(me.state)) return {};
     // ---- defence (delayed perception) ----
     const projIn = S.proj && Math.sign(me.x - S.proj.x) === Math.sign(S.proj.vx) && Math.abs(S.proj.x - me.x) < 240;
@@ -1566,13 +1569,13 @@ class CPU {
       const d = Math.abs(S.proj.x - me.x);
       if (this.blockT > 0) { this.blockT--; return { [S.proj.vx > 0 ? 'l' : 'r']: true }; }
       if (d > 120 && d < 210 && chance(0.04 + P.aa * 0.05)) { this.seq(me, [['u+f', 3]]); return this.q.shift(); }
-      if (me.meter >= 100 && chance(P.superP * 0.05)) { this.special(me, 'qcf2', 'hp'); return this.q.shift(); }
-      if (d > 180 && !g.projs.some(p => p.owner === me) && chance(P.special * 0.06)) { this.special(me, 'qcf', 'lp'); return this.q.shift(); }
+      if (me.meter >= 100 && chance(P.superP * 0.05)) { this.special(me, 'downDown', 'hp'); return this.q.shift(); }
+      if (d > 180 && !g.projs.some(p => p.owner === me) && chance(P.special * 0.06)) { this.special(me, 'downFwd', 'lp'); return this.q.shift(); }
       if (chance(P.block)) { this.blockT = 12; return { [S.proj.vx > 0 ? 'l' : 'r']: true }; }
     }
     if (S.air && Math.abs(S.x - me.x) < 170 && S.vy < 3 && Math.sign(S.x - me.x) === toward && Math.abs(S.vx) > 0.5 && Math.sign(S.vx) === -toward) {
       if (this.aaRoll === undefined) this.aaRoll = Math.random();
-      if (this.aaRoll < P.aa && dist < 150 && op.y < 130) { this.aaRoll = undefined; chance(0.7) ? this.special(me, 'dp', 'hp') : this.seq(me, [['d+hp', 2]]); return this.q.shift(); }
+      if (this.aaRoll < P.aa && dist < 150 && op.y < 130) { this.aaRoll = undefined; chance(0.7) ? this.special(me, 'downUp', 'hp') : this.seq(me, [['d+hp', 2]]); return this.q.shift(); }
       if (this.aaRoll >= P.aa && chance(P.block)) return { [away]: true };
     } else this.aaRoll = undefined;
     if (S.atk && dist < (S.reach || 70) + 60) {
@@ -1581,7 +1584,7 @@ class CPU {
     if (this.blockT > 0) { this.blockT--; return { [away]: true, d: S.low }; }
     // ---- punish whiffs ----
     if (S.rec && dist < 120 && chance(P.punish * 0.3)) {
-      if (dist < 90 && chance(0.5)) this.special(me, 'dp', 'hp'); else this.seq(me, [['hp', 2]]);
+      if (dist < 90 && chance(0.5)) this.special(me, 'downUp', 'hp'); else this.seq(me, [['hp', 2]]);
       return this.q.shift();
     }
     // ---- offence ----
@@ -1591,18 +1594,18 @@ class CPU {
     if (--this.wait > 0) return {};
     this.wait = Math.round(P.think[0] + Math.random() * (P.think[1] - P.think[0]));
     const mine = g.projs.some(p => p.owner === me);
-    if (me.meter >= 100 && dist < 420 && !op.air() && chance(P.superP * 0.35)) { this.special(me, 'qcf2', 'hp'); return this.q.shift(); }
+    if (me.meter >= 100 && dist < 420 && !op.air() && chance(P.superP * 0.35)) { this.special(me, 'downDown', 'hp'); return this.q.shift(); }
     const r = Math.random();
     if (dist > 260) {
-      if (!mine && r < P.special * 0.6) this.special(me, 'qcf', chance(0.5) ? 'lp' : 'hp');
+      if (!mine && r < P.special * 0.6) this.special(me, 'downFwd', chance(0.5) ? 'lp' : 'hp');
       else if (r < 0.75) { this.walk = 20 + (Math.random() * 30 | 0); this.walkDir = 'f'; }
       else this.seq(me, [['u+f', 3]]);
     } else if (dist > 130) {
-      if (!mine && r < P.special * 0.4) this.special(me, 'qcf', chance(0.5) ? 'lp' : 'hp');
+      if (!mine && r < P.special * 0.4) this.special(me, 'downFwd', chance(0.5) ? 'lp' : 'hp');
       else if (r < 0.45) { this.walk = 10 + (Math.random() * 20 | 0); this.walkDir = 'f'; }
       else if (r < 0.6 && dist < 175) this.seq(me, [['hk', 2]]);
       else if (r < 0.72) this.seq(me, [['u+f', 3]]);
-      else if (r < 0.8 && dist < 220) this.special(me, 'qcb', chance(0.5) ? 'lk' : 'hk');
+      else if (r < 0.8 && dist < 220) this.special(me, 'downBack', chance(0.5) ? 'lk' : 'hk');
       else if (r < 0.88) { this.walk = 12; this.walkDir = 'b'; }
     } else {
       if (dist < 88 && r < 0.18) this.seq(me, [['f+hp', 2]]);
@@ -2705,7 +2708,7 @@ const HowTo = {
     col(400, 64, 'PLAYER 2 KEYS', [['MOVE', 'ARROW KEYS'], ['PUNCH', 'NUM 4 / 5  OR  [ ]'], ['KICK', 'NUM 1 / 2  OR  ; \''], ['GAMEPADS', 'X Y PUNCH · A B KICK']]);
     const SC = CHARACTERS[((this.t / 210) | 0) % CHARACTERS.length];   // cycle through each fighter's specials
     col(28, 196, SC.name + ' SPECIALS', SC.moveList.map(r => [r[0], r[1]]));
-    col(400, 196, 'BASICS', [['BLOCK', 'HOLD AWAY'], ['BLOCK LOW', 'HOLD ↙ (DOWN-BACK)'], ['JUMP-INS', 'MUST BE BLOCKED STANDING'], ['COMBOS', 'CANCEL NORMALS INTO SPECIALS'], ['SUPER METER', 'FILLS AS YOU FIGHT']]);
+    col(400, 196, 'BASICS', [['SPECIALS', '↓ THEN A DIRECTION + BUTTON'], ['BLOCK', 'HOLD AWAY'], ['BLOCK LOW', 'HOLD ↙ (DOWN-BACK)'], ['JUMP-INS', 'MUST BE BLOCKED STANDING'], ['COMBOS', 'CANCEL NORMALS INTO SPECIALS'], ['SUPER METER', 'FILLS AS YOU FIGHT']]);
     if ((this.t >> 5) % 2 === 0) text(ctx, 'PRESS ANY BUTTON TO GO BACK', W / 2, H - 26, { s: 2, c: '#fff', o: INK, a: 'c' });
   },
 };
